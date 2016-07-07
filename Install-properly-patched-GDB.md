@@ -22,5 +22,5 @@ In the check install process, choose the following options:
 
 To uninstall it later, just run:
 ```
-sudo dpkg -R gdb-patched
+sudo dpkg -r gdb-patched
 ```
